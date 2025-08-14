@@ -1,5 +1,3 @@
-
-
 export const MOVIES = [
   {
     //1
@@ -7,17 +5,17 @@ export const MOVIES = [
     image: "roki.jpg",
     rating: 8.8,
     trailerYoutubeId: "xsF7kgD5Q5I",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -27,17 +25,17 @@ export const MOVIES = [
     image: "ORANGE.png",
     rating: 7.8,
     trailerYoutubeId: "vY0qzXi5oJg",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -47,17 +45,17 @@ export const MOVIES = [
     image: "Dekster.webp",
     rating: 8.3,
     trailerYoutubeId: "1UJz0O2NjOo",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -67,17 +65,17 @@ export const MOVIES = [
     image: "GameOfThrons.webp",
     rating: 9.0,
     trailerYoutubeId: "bjqEWgDVPe0",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -87,17 +85,17 @@ export const MOVIES = [
     image: "AAA.webp",
     rating: 8.8,
     trailerYoutubeId: "fXmAurh012s",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -107,17 +105,17 @@ export const MOVIES = [
     image: "Soprano.webp",
     rating: 8.9,
     trailerYoutubeId: "KMx4iFcozK0",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -127,17 +125,17 @@ export const MOVIES = [
     image: "Wayne.webp",
     rating: 8.1,
     trailerYoutubeId: "Rz7-lOgouRM",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -147,17 +145,17 @@ export const MOVIES = [
     image: "StrangerThings.webp",
     rating: 8.4,
     trailerYoutubeId: "b9EkMc79ZSU",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -167,17 +165,17 @@ export const MOVIES = [
     image: "PeaceMaker.webp",
     rating: 8.0,
     trailerYoutubeId: "WHXq62VCaCM",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -187,17 +185,17 @@ export const MOVIES = [
     image: "Boys.jpg",
     rating: 8.3,
     trailerYoutubeId: "M1bhOaLV4FU",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -207,17 +205,17 @@ export const MOVIES = [
     image: "SuperNatural.webp",
     rating: 8.2,
     trailerYoutubeId: "t-775JyzDTk",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -227,17 +225,17 @@ export const MOVIES = [
     image: "TheWalkingDead.webp",
     rating: 8.2,
     trailerYoutubeId: "sfAc2U20uyg",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -247,17 +245,17 @@ export const MOVIES = [
     image: "PeakyBlinders.jpg",
     rating: 8.4,
     trailerYoutubeId: "oVzVdvGIC7U",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -267,17 +265,17 @@ export const MOVIES = [
     image: "CiberpunkEngerunner.webp",
     rating: 7.9,
     trailerYoutubeId: "JtqIas3bYhg",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
@@ -287,17 +285,17 @@ export const MOVIES = [
     image: "BetterCallSaul.jpg",
     rating: 8.4,
     trailerYoutubeId: "PjElOuIECdE",
-    seria: "RO.mp4",
+    seria: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
     series: [
       {
         num: 1,
         title: "Серия 1:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
       {
         num: 2,
         title: "Серия 2:Начало",
-        file: "RO.mp4",
+        file: "https://drive.google.com/file/d/1h8XCPCeB4eWScs8sI9rrFXywcbfVo3Gg/view?usp=drive_link",
       },
     ],
   },
