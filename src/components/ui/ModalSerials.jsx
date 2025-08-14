@@ -1,0 +1,39 @@
+import { createPortal } from 'react-dom'
+import { useEffect } from 'react'
+
+
+export function ModalSerials({children, onClose }) {
+  useEffect(() => {
+    const handleEsc = e => {
+      if (e.key === 'Escape') onClose()
+    }
+
+    window.addEventListener('keydown', handleEsc);
+
+    return () => window.removeEventListener('keydown', handleEsc);
+  }, [onClose])
+
+
+  return createPortal(
+    <div className="fixed inset-0 z-50 bg-black/50 backdrop-blur-sm flex items-center justify-center">
+      <div className="relative h-[800px] w-[580px] my-auto max-w-xl bg-neutral-900 text-white p-6 rounded-2xl shadow-lg animated-fadeIn">
+        <button
+          onClick={() => {
+            onClose()
+          }}
+          className="absolute top-3 right-3 text-white text-xl hover:text-red-600 transition bg-red-600 w-[20px]"
+          aria-label="Close modal"
+        >
+          X
+        </button>
+        <div className="flex justify-center items-center">
+          {children}
+        </div>
+      </div>
+    </div>,
+    document.body
+  )
+}
+
+
+
